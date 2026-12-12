@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw test)",
+      "Bash(./mvnw test *)",
+      "Bash(./mvnw -q compile *)",
+      "Bash(./mvnw compile *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git rev-parse *)",
+      "Edit(./engineering/**)",
+      "Write(./engineering/**)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean *)",
+      "Bash(git checkout -- *)",
+      "Bash(rm -rf *)",
+      "Edit(./pom.xml)",
+      "Write(./pom.xml)",
+      "Edit(./src/main/resources/application*.properties)",
+      "Write(./src/main/resources/application*.properties)",
+      "Edit(./.claude/settings.json)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/application-local.properties)",
+      "Edit(./.env)",
+      "Edit(./.env.*)"
+    ]
+  }
+}
